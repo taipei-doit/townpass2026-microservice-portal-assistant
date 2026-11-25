@@ -1,0 +1,644 @@
+{
+ "version": 1,
+ "status": "DRAFT translations (machine-assisted, 2026-11-08; Filipino tl AI drafts 2026-11-11), pending native-speaker review. Keys are the Chinese source texts in lib/page/guided_assistant/; keep {name} placeholders; {page:X} shows the page's own word X as the page shows it (translated by PageTranslation).",
+ "section": "disaster_report",
+ "strings": {
+  "{failed}{scroll}在「災情描述」勾你看到的狀況，至少勾一個。有人受傷、受困，請直接打 119。": {
+   "en": "{failed}{scroll}Under “{page:災情描述}”, tick what you see, at least one. If someone is hurt or trapped, call 119 right away.",
+   "ja": "{failed}{scroll}「{page:災情描述}」で、見た状況にチェックしてください。少なくとも一つです。けが人や閉じ込められた人がいるときは、すぐ 119 に電話してください。",
+   "vi": "{failed}{scroll}Ở “{page:災情描述}”, đánh dấu tình trạng bạn thấy, ít nhất một ô. Có người bị thương hoặc mắc kẹt, hãy gọi ngay 119.",
+   "id": "{failed}{scroll}Di “{page:災情描述}”, centang keadaan yang Anda lihat, minimal satu. Kalau ada yang terluka atau terjebak, langsung telepon 119.",
+   "tl": "{failed}{scroll}Sa “{page:災情描述}”, lagyan ng tsek ang nakikita mo, kahit isa man lang. Kung may nasaktan o na-trap, tumawag agad sa 119."
+  },
+  "{failed}{scroll}在「災情描述」勾你看到的狀況，至少勾一個，例如「道路」表示影響到馬路。有人受傷、受困，請直接打 119。": {
+   "en": "{failed}{scroll}Under “{page:災情描述}”, tick what you see, at least one. For example, “{page:道路}” means the road is affected. If someone is hurt or trapped, call 119 right away.",
+   "ja": "{failed}{scroll}「{page:災情描述}」で、見た状況にチェックしてください。少なくとも一つです。例えば「{page:道路}」は道路に影響があるという意味です。けが人や閉じ込められた人がいるときは、すぐ 119 に電話してください。",
+   "vi": "{failed}{scroll}Ở “{page:災情描述}”, đánh dấu tình trạng bạn thấy, ít nhất một ô, ví dụ “{page:道路}” nghĩa là ảnh hưởng đến đường. Có người bị thương hoặc mắc kẹt, hãy gọi ngay 119.",
+   "id": "{failed}{scroll}Di “{page:災情描述}”, centang keadaan yang Anda lihat, minimal satu. Misalnya “{page:道路}” berarti jalan terdampak. Kalau ada yang terluka atau terjebak, langsung telepon 119.",
+   "tl": "{failed}{scroll}Sa “{page:災情描述}”, lagyan ng tsek ang nakikita mo, kahit isa man lang. Halimbawa, ang “{page:道路}” ay nangangahulugang apektado ang kalsada. Kung may nasaktan o na-trap, tumawag agad sa 119."
+  },
+  "{failed}{scroll}在「災情描述」勾看到的狀況，或填下面的數字（例如沖刷幾根），至少填一項。有人受傷、受困，請直接打 119。": {
+   "en": "{failed}{scroll}Under “{page:災情描述}”, tick what you see or fill in a number below (e.g. how many are scoured), at least one. If someone is hurt or trapped, call 119 right away.",
+   "ja": "{failed}{scroll}「{page:災情描述}」で見た状況にチェックするか、下の数字（例：洗掘された本数）を入力してください。少なくとも一つです。けが人や閉じ込められた人がいるときは、すぐ 119 に電話してください。",
+   "vi": "{failed}{scroll}Ở “{page:災情描述}”, đánh dấu tình trạng bạn thấy hoặc điền số bên dưới (ví dụ số trụ bị xói), ít nhất một mục. Có người bị thương hoặc mắc kẹt, hãy gọi ngay 119.",
+   "id": "{failed}{scroll}Di “{page:災情描述}”, centang keadaan yang Anda lihat atau isi angka di bawah (misalnya berapa yang tergerus), minimal satu. Kalau ada yang terluka atau terjebak, langsung telepon 119.",
+   "tl": "{failed}{scroll}Sa “{page:災情描述}”, lagyan ng tsek ang nakikita mo o maglagay ng numero sa ibaba (hal. ilan ang inagnas ng agos), kahit isa man lang. Kung may nasaktan o na-trap, tumawag agad sa 119."
+  },
+  "{failed}{scroll}這一頁的「災情描述」沒有可以勾的選項，請在「補充描述」寫看到的狀況，例如「路燈不亮」或「道路被土石擋住」。": {
+   "en": "{failed}{scroll}“{page:災情描述}” on this page has no boxes to tick. Write what you see in “{page:補充描述}”, e.g. “the street light is out” or “the road is blocked by mud and rocks”.",
+   "ja": "{failed}{scroll}このページの「{page:災情描述}」にはチェックする項目がありません。「{page:補充描述}」に見た状況を書いてください。例：「街灯がつかない」「道路が土砂でふさがれている」。",
+   "vi": "{failed}{scroll}“{page:災情描述}” ở trang này không có ô để đánh dấu. Hãy viết tình trạng bạn thấy vào “{page:補充描述}”, ví dụ “đèn đường không sáng” hoặc “đường bị đất đá chặn”.",
+   "id": "{failed}{scroll}“{page:災情描述}” di halaman ini tidak punya kotak untuk dicentang. Tulis keadaan yang Anda lihat di “{page:補充描述}”, misalnya “lampu jalan mati” atau “jalan tertutup tanah dan batu”.",
+   "tl": "{failed}{scroll}Walang kahong mate-tsek sa “{page:災情描述}” sa page na ito. Isulat ang nakikita mo sa “{page:補充描述}”, hal. “patay ang ilaw sa kalye” o “nakaharang ang putik at bato sa kalsada”."
+  },
+  "{fire}{what}點一下框框，打災情發生的地址，例如「臺北市信義區市府路1號」；也可以按框框右邊的定位圖示，直接用你現在的位置。": {
+   "en": "{fire}{what}Tap the box and type the address where it happened, e.g. “臺北市信義區市府路1號”. Or tap the location icon on the right of the box to use where you are now.",
+   "ja": "{fire}{what}枠をタップして、災害が起きた場所の住所を入力してください。例：「臺北市信義區市府路1號」。枠の右の位置アイコンを押すと、今いる場所をそのまま使えます。",
+   "vi": "{fire}{what}Chạm vào ô, gõ địa chỉ nơi xảy ra thiên tai, ví dụ “臺北市信義區市府路1號”; hoặc bấm biểu tượng định vị bên phải ô để dùng vị trí hiện tại của bạn.",
+   "id": "{fire}{what}Ketuk kotaknya dan ketik alamat lokasi bencana, misalnya “臺北市信義區市府路1號”. Atau tekan ikon lokasi di kanan kotak untuk memakai lokasi Anda sekarang.",
+   "tl": "{fire}{what}I-tap ang kahon at i-type ang address kung saan ito nangyari, hal. “臺北市信義區市府路1號”. O i-tap ang icon ng lokasyon sa kanan ng kahon para gamitin ang kinaroroonan mo ngayon."
+  },
+  "{note}{scroll}最後確認一下：{at}{cat}沒問題就自己按「送出」喔。這是示範網站，不會真的通報。": {
+   "en": "{note}{scroll}Last check. {at}{cat}If everything looks right, tap “{page:送出}” yourself. This is a demo site, so nothing is really reported.",
+   "ja": "{note}{scroll}最後に確認しましょう。{at}{cat}問題なければ、ご自身で「{page:送出}」を押してください。これはデモサイトなので、実際には通報されません。",
+   "vi": "{note}{scroll}Kiểm tra lần cuối. {at}{cat}Nếu không có vấn đề gì, bạn tự bấm “{page:送出}” nhé. Đây là trang web mẫu, sẽ không báo thật.",
+   "id": "{note}{scroll}Periksa sekali lagi. {at}{cat}Kalau sudah benar, tekan sendiri “{page:送出}”. Ini situs demo, jadi tidak benar-benar dilaporkan.",
+   "tl": "{note}{scroll}Huling pagsusuri. {at}{cat}Kung tama ang lahat, ikaw mismo ang mag-tap ng “{page:送出}”. Demo site lang ito, kaya walang talagang maiuulat."
+  },
+  "{note}勾好了！「送出」現在可以按了。": {
+   "en": "{note}Ticked! You can tap “{page:送出}” now.",
+   "ja": "{note}チェックできました！「{page:送出}」が押せるようになりました。",
+   "vi": "{note}Đánh dấu xong rồi! Giờ bấm “{page:送出}” được rồi.",
+   "id": "{note}Sudah dicentang! Sekarang “{page:送出}” bisa ditekan.",
+   "tl": "{note}Nalagyan na ng tsek! Puwede mo nang i-tap ang “{page:送出}”."
+  },
+  "「人員傷亡」下面的小方框，點一下就是勾選；也可以在下面的格子填數字，或寫「補充描述」。": {
+   "en": "Tap a small box under “{page:人員傷亡}” to tick it. You can also fill in a number in the boxes below, or write in “{page:補充描述}”.",
+   "ja": "「{page:人員傷亡}」の下の小さな四角をタップするとチェックできます。下の欄に数字を入れたり、「{page:補充描述}」に書いたりしてもかまいません。",
+   "vi": "Chạm vào ô nhỏ dưới “{page:人員傷亡}” là đánh dấu; cũng có thể điền số vào các ô bên dưới, hoặc viết “{page:補充描述}”.",
+   "id": "Ketuk kotak kecil di bawah “{page:人員傷亡}” untuk mencentang. Anda juga bisa mengisi angka di kolom bawah, atau menulis di “{page:補充描述}”.",
+   "tl": "I-tap ang maliit na kahon sa ilalim ng “{page:人員傷亡}” para lagyan ng tsek. Puwede ka ring maglagay ng numero sa mga kahon sa ibaba, o magsulat sa “{page:補充描述}”."
+  },
+  "「人員傷亡」和「影響交通」下面的小方框，點一下就是勾選。下面還可以寫「補充描述」或附照片。": {
+   "en": "Tap the small boxes under “{page:人員傷亡}” and “{page:影響交通}” to tick them. Below that you can also write “{page:補充描述}” or add photos.",
+   "ja": "「{page:人員傷亡}」と「{page:影響交通}」の下の小さな四角をタップするとチェックできます。その下で「{page:補充描述}」を書いたり、写真を付けたりもできます。",
+   "vi": "Chạm vào các ô nhỏ dưới “{page:人員傷亡}” và “{page:影響交通}” để đánh dấu. Bên dưới còn có thể viết “{page:補充描述}” hoặc đính kèm ảnh.",
+   "id": "Ketuk kotak kecil di bawah “{page:人員傷亡}” dan “{page:影響交通}” untuk mencentang. Di bawahnya Anda juga bisa menulis “{page:補充描述}” atau melampirkan foto.",
+   "tl": "I-tap ang maliliit na kahon sa ilalim ng “{page:人員傷亡}” at “{page:影響交通}” para lagyan ng tsek. Sa ibaba nito, puwede ka ring magsulat sa “{page:補充描述}” o magdagdag ng mga larawan."
+  },
+  "「地點描述」是補充說明位置，例如「公園門口旁邊」。不寫也可以：按卡片上的「跳過這格」，或說「跳過」。": {
+   "en": "“{page:地點描述}” adds detail about the place, e.g. “公園門口旁邊” (next to the park entrance). You can leave it empty: tap “Skip this field” on the card, or say “skip”.",
+   "ja": "「{page:地點描述}」は場所の補足です。例：「公園門口旁邊」（公園の入口の横）。書かなくても大丈夫です。カードの「この欄をスキップ」を押すか、「スキップ」と言ってください。",
+   "vi": "“{page:地點描述}” là phần nói thêm về vị trí, ví dụ “公園門口旁邊” (cạnh cổng công viên). Không viết cũng được: bấm “Bỏ qua ô này” trên thẻ, hoặc nói “bỏ qua”.",
+   "id": "“{page:地點描述}” untuk menambah keterangan lokasi, misalnya “公園門口旁邊” (di samping pintu taman). Boleh dikosongkan: tekan “Lewati kolom ini” di kartu, atau ucapkan “lewati”.",
+   "tl": "Ang “{page:地點描述}” ay dagdag na detalye ng lugar, hal. “公園門口旁邊” (katabi ng pasukan ng parke). Puwede itong iwanang blangko: i-tap ang “Laktawan ito” sa card, o sabihin ang “laktawan”."
+  },
+  "「地點描述」這格可以不填。想補充位置，點框框寫，例如「公園門口旁邊」；不寫就按「跳過這格」。": {
+   "en": "“{page:地點描述}” is optional. To add detail about the place, tap the box and write it, e.g. “公園門口旁邊” (next to the park entrance). If not, tap “Skip this field”.",
+   "ja": "「{page:地點描述}」は書かなくても大丈夫です。場所を補足するなら、枠をタップして書いてください。例：「公園門口旁邊」（公園の入口の横）。書かないなら「この欄をスキップ」を押します。",
+   "vi": "Ô “{page:地點描述}” không điền cũng được. Muốn nói thêm về vị trí, chạm vào ô và viết, ví dụ “公園門口旁邊” (cạnh cổng công viên); không viết thì bấm “Bỏ qua ô này”.",
+   "id": "Kotak “{page:地點描述}” boleh dikosongkan. Untuk menambah keterangan lokasi, ketuk kotaknya dan tulis, misalnya “公園門口旁邊” (di samping pintu taman). Kalau tidak, tekan “Lewati kolom ini”.",
+   "tl": "Puwedeng iwanang blangko ang “{page:地點描述}”. Para magdagdag ng detalye ng lugar, i-tap ang kahon at isulat, hal. “公園門口旁邊” (katabi ng pasukan ng parke). Kung hindi, i-tap ang “Laktawan ito”."
+  },
+  "「補充描述」可以多寫看到的細節。不寫也可以：按卡片上的「跳過這格」，或說「跳過」。": {
+   "en": "In “{page:補充描述}” you can write more about what you saw. You can leave it empty: tap “Skip this field” on the card, or say “skip”.",
+   "ja": "「{page:補充描述}」には、見たことをもっと詳しく書けます。書かなくても大丈夫です。カードの「この欄をスキップ」を押すか、「スキップ」と言ってください。",
+   "vi": "Ở “{page:補充描述}” có thể viết thêm chi tiết đã thấy. Không viết cũng được: bấm “Bỏ qua ô này” trên thẻ, hoặc nói “bỏ qua”.",
+   "id": "Di “{page:補充描述}” Anda bisa menulis lebih rinci apa yang Anda lihat. Boleh dikosongkan: tekan “Lewati kolom ini” di kartu, atau ucapkan “lewati”.",
+   "tl": "Sa “{page:補充描述}”, puwede mong isulat ang iba pang detalyeng nakita mo. Puwede itong iwanang blangko: i-tap ang “Laktawan ito” sa card, o sabihin ang “laktawan”."
+  },
+  "「補充描述」這格可以不寫。想多說明，點框框寫看到的細節，例如「整排路燈都不亮」；不寫就按「跳過這格」。": {
+   "en": "“{page:補充描述}” is optional. To say more, tap the box and write what you saw, e.g. “整排路燈都不亮” (the whole row of street lights is out). If not, tap “Skip this field”.",
+   "ja": "「{page:補充描述}」は書かなくても大丈夫です。詳しく伝えたいなら、枠をタップして見たことを書いてください。例：「整排路燈都不亮」（街灯が一列全部消えている）。書かないなら「この欄をスキップ」を押します。",
+   "vi": "Ô “{page:補充描述}” không viết cũng được. Muốn nói rõ hơn, chạm vào ô và viết chi tiết đã thấy, ví dụ “整排路燈都不亮” (cả dãy đèn đường đều tắt); không viết thì bấm “Bỏ qua ô này”.",
+   "id": "Kotak “{page:補充描述}” boleh dikosongkan. Untuk menjelaskan lebih banyak, ketuk kotaknya dan tulis apa yang Anda lihat, misalnya “整排路燈都不亮” (seluruh deretan lampu jalan mati). Kalau tidak, tekan “Lewati kolom ini”.",
+   "tl": "Puwedeng iwanang blangko ang “{page:補充描述}”. Para magpaliwanag pa, i-tap ang kahon at isulat ang nakita mo, hal. “整排路燈都不亮” (patay ang buong hilera ng ilaw sa kalye). Kung hindi, i-tap ang “Laktawan ito”."
+  },
+  "「送出」沒有成功，因為還沒填「災情描述」。": {
+   "en": "“{page:送出}” didn’t go through because “{page:災情描述}” is still empty. ",
+   "ja": "「{page:災情描述}」がまだ空なので、「{page:送出}」できませんでした。",
+   "vi": "Chưa gửi được vì “{page:災情描述}” còn trống. ",
+   "id": "“{page:送出}” belum berhasil karena “{page:災情描述}” belum diisi. ",
+   "tl": "Hindi natuloy ang “{page:送出}” dahil wala pang laman ang “{page:災情描述}”. "
+  },
+  "「送出」還是灰色的。先勾「提供個人資料給承辦人員」，它才會變成可以按。": {
+   "en": "“{page:送出}” is still grey. Tick “{page:提供個人資料給承辦人員}” first, then it can be tapped.",
+   "ja": "「{page:送出}」はまだ灰色です。先に「{page:提供個人資料給承辦人員}」にチェックすると、押せるようになります。",
+   "vi": "“{page:送出}” vẫn còn màu xám. Hãy đánh dấu “{page:提供個人資料給承辦人員}” trước, nút đó mới bấm được.",
+   "id": "“{page:送出}” masih abu-abu. Centang dulu “{page:提供個人資料給承辦人員}”, baru tombolnya bisa ditekan.",
+   "tl": "Kulay abo pa rin ang “{page:送出}”. Lagyan muna ng tsek ang “{page:提供個人資料給承辦人員}”, at saka ito mata-tap."
+  },
+  "「附件」這格可以不加。想附上照片，點「最多上傳 3個檔案」的方框，選手機裡的照片；不加就按「跳過這格」。": {
+   "en": "“{page:附件}” is optional. To add photos, tap the “{page:最多上傳 3個檔案}” box and pick photos from your phone. If not, tap “Skip this field”.",
+   "ja": "「{page:附件}」は付けなくても大丈夫です。写真を付けるなら、「{page:最多上傳 3個檔案}」の枠をタップしてスマホの写真を選んでください。付けないなら「この欄をスキップ」を押します。",
+   "vi": "“{page:附件}” không thêm cũng được. Muốn đính kèm ảnh, chạm vào ô “{page:最多上傳 3個檔案}” và chọn ảnh trong điện thoại; không thêm thì bấm “Bỏ qua ô này”.",
+   "id": "“{page:附件}” boleh tidak diisi. Untuk melampirkan foto, ketuk kotak “{page:最多上傳 3個檔案}” dan pilih foto di ponsel Anda. Kalau tidak, tekan “Lewati kolom ini”.",
+   "tl": "Hindi kailangan ang “{page:附件}”. Para magdagdag ng larawan, i-tap ang kahon na “{page:最多上傳 3個檔案}” at pumili ng larawan sa iyong phone. Kung hindi, i-tap ang “Laktawan ito”."
+  },
+  "下面的「地點描述」可以補充說明，例如「公園門口旁邊」，不寫也可以。": {
+   "en": "In “{page:地點描述}” below you can add more detail, e.g. “公園門口旁邊” (next to the park entrance). You can leave it empty.",
+   "ja": "下の「{page:地點描述}」で補足できます。例：「公園門口旁邊」（公園の入口の横）。書かなくても大丈夫です。",
+   "vi": "Ở “{page:地點描述}” bên dưới có thể nói thêm, ví dụ “公園門口旁邊” (cạnh cổng công viên), không viết cũng được.",
+   "id": "Di “{page:地點描述}” di bawah Anda bisa menambah keterangan, misalnya “公園門口旁邊” (di samping pintu taman). Boleh dikosongkan.",
+   "tl": "Sa “{page:地點描述}” sa ibaba, puwede kang magdagdag ng detalye, hal. “公園門口旁邊” (katabi ng pasukan ng parke). Puwede itong iwanang blangko."
+  },
+  "下面的「補充描述」可以多寫一點，也可以按「最多上傳 3個檔案」附照片，都不是一定要。": {
+   "en": "In “{page:補充描述}” below you can write more, and you can tap “{page:最多上傳 3個檔案}” to add photos. Neither is required.",
+   "ja": "下の「{page:補充描述}」にもう少し書いたり、「{page:最多上傳 3個檔案}」を押して写真を付けたりできます。どちらも必須ではありません。",
+   "vi": "Ở “{page:補充描述}” bên dưới có thể viết thêm, cũng có thể bấm “{page:最多上傳 3個檔案}” để đính kèm ảnh, đều không bắt buộc.",
+   "id": "Di “{page:補充描述}” di bawah Anda bisa menulis lebih banyak, dan bisa menekan “{page:最多上傳 3個檔案}” untuk melampirkan foto. Keduanya tidak wajib.",
+   "tl": "Sa “{page:補充描述}” sa ibaba, puwede kang magsulat pa, at puwede mong i-tap ang “{page:最多上傳 3個檔案}” para magdagdag ng mga larawan. Hindi kailangan ang alinman dito."
+  },
+  "你選的是{cat}。": {
+   "en": "You picked {cat}. ",
+   "ja": "選んだのは{cat}です。",
+   "vi": "Bạn đã chọn {cat}. ",
+   "id": "Anda memilih {cat}. ",
+   "tl": "Ang pinili mo ay {cat}. "
+  },
+  "其他(前述以外火災)": {
+   "en": "Other fire",
+   "ja": "その他の火災",
+   "vi": "Đám cháy khác",
+   "id": "Kebakaran lainnya",
+   "tl": "Iba pang sunog"
+  },
+  "前述以外之橋梁災情": {
+   "en": "Other bridge damage",
+   "ja": "その他の橋の被害",
+   "vi": "Hư hại cầu khác",
+   "id": "Kerusakan jembatan lainnya",
+   "tl": "Iba pang pinsala sa tulay"
+  },
+  "勾好了！「送出」現在可以按了。": {
+   "en": "Ticked! You can tap “{page:送出}” now.",
+   "ja": "チェックできました！「{page:送出}」が押せるようになりました。",
+   "vi": "Đánh dấu xong rồi! Giờ bấm “{page:送出}” được rồi.",
+   "id": "Sudah dicentang! Sekarang “{page:送出}” bisa ditekan.",
+   "tl": "Nalagyan na ng tsek! Puwede mo nang i-tap ang “{page:送出}”."
+  },
+  "勾選「提供個人資料給承辦人員」": {
+   "en": "Tick “{page:提供個人資料給承辦人員}”",
+   "ja": "「{page:提供個人資料給承辦人員}」にチェックする",
+   "vi": "Đánh dấu “{page:提供個人資料給承辦人員}”",
+   "id": "Centang “{page:提供個人資料給承辦人員}”",
+   "tl": "I-tsek ang “{page:提供個人資料給承辦人員}”"
+  },
+  "勾選提供個人資料": {
+   "en": "Tick to share your details",
+   "ja": "個人情報の提供にチェック",
+   "vi": "Đánh dấu cung cấp thông tin cá nhân",
+   "id": "Centang untuk memberikan data pribadi",
+   "tl": "I-check para ibigay ang personal na detalye"
+  },
+  "勾選災情狀況": {
+   "en": "Tick what you see",
+   "ja": "災害の状況にチェックする",
+   "vi": "Đánh dấu tình trạng thiên tai",
+   "id": "Centang keadaan bencana",
+   "tl": "I-tsek ang nakikita mo"
+  },
+  "勾選看到的狀況": {
+   "en": "Tick what you saw",
+   "ja": "見た状況にチェック",
+   "vi": "Đánh dấu tình trạng bạn thấy",
+   "id": "Centang kondisi yang terlihat",
+   "tl": "I-check ang mga nakita mo"
+  },
+  "危險物品火災": {
+   "en": "Hazardous material fire",
+   "ja": "危険物火災",
+   "vi": "Cháy vật liệu nguy hiểm",
+   "id": "Kebakaran bahan berbahaya",
+   "tl": "Sunog dahil sa mapanganib na materyales"
+  },
+  "同意提供聯絡資料": {
+   "en": "Agree to share contact details",
+   "ja": "連絡先の提供に同意する",
+   "vi": "Đồng ý cung cấp thông tin liên lạc",
+   "id": "Setujui berbagi data kontak",
+   "tl": "Pumayag na ibahagi ang contact details"
+  },
+  "回到災情通報": {
+   "en": "Back to Disaster report",
+   "ja": "災害通報に戻る",
+   "vi": "Quay lại Báo cáo thiên tai",
+   "id": "Kembali ke Laporan bencana",
+   "tl": "Bumalik sa Ulat sa sakuna"
+  },
+  "回到災情通報畫面": {
+   "en": "Back to the Disaster report screen",
+   "ja": "災害通報の画面に戻る",
+   "vi": "Quay lại màn hình Báo cáo thiên tai",
+   "id": "Kembali ke layar Laporan bencana",
+   "tl": "Bumalik sa screen ng Ulat sa sakuna"
+  },
+  "土石崩落": {
+   "en": "Landslide or rockfall",
+   "ja": "土砂崩れ・落石",
+   "vi": "Sạt lở đất đá",
+   "id": "Longsor atau batu jatuh",
+   "tl": "Pagguho ng lupa o bato"
+  },
+  "土石流": {
+   "en": "Debris flow",
+   "ja": "土石流",
+   "vi": "Lũ bùn đá",
+   "id": "Aliran debris",
+   "tl": "Pag-agos ng putik at bato"
+  },
+  "在「標注災情發生地點」打地址，或按框框右邊的定位圖示。": {
+   "en": "Type the address in “{page:標注災情發生地點}”, or tap the location icon on the right of the box.",
+   "ja": "「{page:標注災情發生地點}」に住所を入力するか、枠の右の位置アイコンを押してください。",
+   "vi": "Gõ địa chỉ vào “{page:標注災情發生地點}”, hoặc bấm biểu tượng định vị bên phải ô.",
+   "id": "Ketik alamat di “{page:標注災情發生地點}”, atau tekan ikon lokasi di kanan kotak.",
+   "tl": "I-type ang address sa “{page:標注災情發生地點}”, o i-tap ang icon ng lokasyon sa kanan ng kahon."
+  },
+  "在「標注災情發生地點」打完整地址。按右邊的定位圖示會問你能不能用位置，按「允許」就會自動填。": {
+   "en": "Type the full address in “{page:標注災情發生地點}”. If you tap the location icon on the right, you’ll be asked whether your location can be used; tap “Allow” and it fills in by itself.",
+   "ja": "「{page:標注災情發生地點}」に住所を全部入力してください。右の位置アイコンを押すと位置情報を使ってよいか聞かれるので、「許可」を押すと自動で入ります。",
+   "vi": "Gõ địa chỉ đầy đủ vào “{page:標注災情發生地點}”. Bấm biểu tượng định vị bên phải sẽ được hỏi có cho dùng vị trí không, bấm “Cho phép” là tự điền.",
+   "id": "Ketik alamat lengkap di “{page:標注災情發生地點}”. Kalau menekan ikon lokasi di kanan, Anda akan ditanya apakah lokasi boleh dipakai; tekan “Izinkan” dan alamat terisi sendiri.",
+   "tl": "I-type ang buong address sa “{page:標注災情發生地點}”. Kapag na-tap mo ang icon ng lokasyon sa kanan, tatanungin ka kung puwedeng gamitin ang iyong lokasyon; i-tap ang “Payagan” at kusa itong mapupunan."
+  },
+  "地址打完後，按鍵盤上的「完成」或「✓」收起鍵盤，就到下一步。": {
+   "en": "After typing the address, tap “Done” or “✓” on the keyboard to close it, and we’ll go to the next step.",
+   "ja": "住所を入力したら、キーボードの「完了」か「✓」を押してキーボードを閉じると、次に進みます。",
+   "vi": "Gõ xong địa chỉ, bấm “Xong” hoặc “✓” trên bàn phím để ẩn bàn phím, rồi sang bước tiếp theo.",
+   "id": "Setelah mengetik alamat, tekan “Selesai” atau “✓” di keyboard untuk menutupnya, lalu lanjut ke langkah berikutnya.",
+   "tl": "Pagkatapos i-type ang address, i-tap ang “Tapos na” o “✓” sa keyboard para isara ito, at pupunta tayo sa susunod na hakbang."
+  },
+  "地點填好了！": {
+   "en": "The place is filled in!",
+   "ja": "場所を入力できました！",
+   "vi": "Đã điền xong địa điểm!",
+   "id": "Lokasi sudah diisi!",
+   "tl": "Napunan na ang lugar!"
+  },
+  "地點描述可以不寫": {
+   "en": "Place details are optional",
+   "ja": "場所の補足は書かなくてよい",
+   "vi": "Mô tả địa điểm không bắt buộc",
+   "id": "Keterangan lokasi boleh kosong",
+   "tl": "Hindi kailangan ang detalye ng lugar"
+  },
+  "地點是「{where}」，": {
+   "en": "Place: “{where}”. ",
+   "ja": "場所は「{where}」、",
+   "vi": "Địa điểm: “{where}”. ",
+   "id": "Lokasi: “{where}”. ",
+   "tl": "Lugar: “{where}”. "
+  },
+  "堰塞湖": {
+   "en": "Landslide dam lake",
+   "ja": "せき止め湖",
+   "vi": "Hồ chắn do sạt lở",
+   "id": "Danau bendungan longsor",
+   "tl": "Lawang nabuo dahil sa pagguho"
+  },
+  "填災情地點": {
+   "en": "Fill in the disaster location",
+   "ja": "災害の場所を入力する",
+   "vi": "Điền địa điểm thiên tai",
+   "id": "Isi lokasi bencana",
+   "tl": "Ilagay ang lokasyon ng sakuna"
+  },
+  "填災情發生地點": {
+   "en": "Fill in where the disaster happened",
+   "ja": "災害が起きた場所を入力する",
+   "vi": "Điền nơi xảy ra thiên tai",
+   "id": "Isi tempat terjadinya bencana",
+   "tl": "Ilagay kung saan nangyari ang sakuna"
+  },
+  "失火了請先打 119！": {
+   "en": "If there’s a fire, call 119 first! ",
+   "ja": "火事のときは、まず 119 に電話してください！",
+   "vi": "Nếu có cháy, hãy gọi 119 trước! ",
+   "id": "Kalau ada kebakaran, telepon 119 dulu! ",
+   "tl": "Kung may sunog, tumawag muna sa 119! "
+  },
+  "好的！已經幫你打開「災情通報」。我們先選災情類別，再填地點和狀況，最後由你自己按「送出」。如果有人受傷、失火或有立即危險，請直接打 119！": {
+   "en": "OK! I’ve opened “Disaster report” for you. First we pick a disaster category, then fill in the place and what you see, and at the end you tap “{page:送出}” yourself. If someone is hurt, there is a fire or there is immediate danger, call 119 right away!",
+   "ja": "わかりました！「災害通報」を開きました。まず災害のカテゴリーを選び、場所と状況を入力して、最後にご自身で「{page:送出}」を押します。けが人がいる、火事、またはすぐに危険があるときは、すぐ 119 に電話してください！",
+   "vi": "Được rồi! Mình đã mở “Báo cáo thiên tai” cho bạn. Trước tiên chọn loại thiên tai, rồi điền địa điểm và tình trạng, cuối cùng bạn tự bấm “{page:送出}”. Nếu có người bị thương, có cháy hoặc nguy hiểm ngay lập tức, hãy gọi ngay 119!",
+   "id": "Baik! “Laporan bencana” sudah saya bukakan. Pertama pilih kategori bencana, lalu isi lokasi dan keadaannya, terakhir Anda sendiri yang menekan “{page:送出}”. Kalau ada yang terluka, ada kebakaran, atau ada bahaya langsung, segera telepon 119!",
+   "tl": "OK! Binuksan ko ang “Ulat sa sakuna” para sa iyo. Pipili muna tayo ng kategorya ng sakuna, pagkatapos ay ilalagay ang lugar at ang nakikita mo, at sa dulo ay ikaw mismo ang mag-tap ng “{page:送出}”. Kung may nasaktan, may sunog o may agarang panganib, tumawag agad sa 119!"
+  },
+  "好的！已經幫你打開「災情通報」，我會在畫面上一步一步帶你做。緊急狀況請直接打 119。": {
+   "en": "OK! I’ve opened “Disaster report” for you. I’ll guide you on the screen step by step. In an emergency, call 119 right away.",
+   "ja": "わかりました！「災害通報」を開きました。画面上で一歩ずつご案内します。緊急のときは、すぐ 119 に電話してください。",
+   "vi": "Được rồi! Mình đã mở “Báo cáo thiên tai” cho bạn, mình sẽ hướng dẫn từng bước trên màn hình. Trường hợp khẩn cấp, hãy gọi ngay 119.",
+   "id": "Baik! “Laporan bencana” sudah saya bukakan. Saya akan memandu langkah demi langkah di layar. Dalam keadaan darurat, segera telepon 119.",
+   "tl": "OK! Binuksan ko ang “Ulat sa sakuna” para sa iyo. Gagabayan kita nang hakbang-hakbang sa screen. Kung emergency, tumawag agad sa 119."
+  },
+  "好的！災情通報打開了，我們一起來{task}。": {
+   "en": "OK! Disaster report is open. Let’s do this together: {task}.",
+   "ja": "わかりました！災害通報を開きました。一緒に進めましょう：{task}。",
+   "vi": "Được rồi! Đã mở Báo cáo thiên tai. Mình cùng làm nhé: {task}.",
+   "id": "Baik! Laporan bencana sudah terbuka. Ayo kita lakukan bersama: {task}.",
+   "tl": "OK! Bukas na ang Ulat sa sakuna. Sabay nating gawin ito: {task}."
+  },
+  "好的！災情通報打開了，我們先選災情類別。緊急狀況請直接打 119。": {
+   "en": "OK! Disaster report is open. First, let’s pick a disaster category. In an emergency, call 119 right away.",
+   "ja": "わかりました！災害通報を開きました。まず災害のカテゴリーを選びましょう。緊急のときは、すぐ 119 に電話してください。",
+   "vi": "Được rồi! Đã mở Báo cáo thiên tai. Trước tiên mình chọn loại thiên tai nhé. Trường hợp khẩn cấp, hãy gọi ngay 119.",
+   "id": "Baik! Laporan bencana sudah terbuka. Pertama, kita pilih kategori bencana. Dalam keadaan darurat, segera telepon 119.",
+   "tl": "OK! Bukas na ang Ulat sa sakuna. Pumili muna tayo ng kategorya ng sakuna. Kung emergency, tumawag agad sa 119."
+  },
+  "它在上面，先往上滑。": {
+   "en": "It’s further up, so scroll up first. ",
+   "ja": "上のほうにあるので、まず上にスクロールしてください。",
+   "vi": "Nó ở bên trên, hãy cuộn lên trước. ",
+   "id": "Letaknya di atas, gulir ke atas dulu. ",
+   "tl": "Nasa itaas pa ito, kaya mag-scroll pataas muna. "
+  },
+  "它在下面，先往下滑。": {
+   "en": "It’s further down, so scroll down first. ",
+   "ja": "下のほうにあるので、まず下にスクロールしてください。",
+   "vi": "Nó ở bên dưới, hãy cuộn xuống trước. ",
+   "id": "Letaknya di bawah, gulir ke bawah dulu. ",
+   "tl": "Nasa ibaba pa ito, kaya mag-scroll pababa muna. "
+  },
+  "工廠火災": {
+   "en": "Factory fire",
+   "ja": "工場火災",
+   "vi": "Cháy nhà máy",
+   "id": "Kebakaran pabrik",
+   "tl": "Sunog sa pabrika"
+  },
+  "建築物火災": {
+   "en": "Building fire",
+   "ja": "建物火災",
+   "vi": "Cháy nhà/công trình",
+   "id": "Kebakaran bangunan",
+   "tl": "Sunog sa gusali"
+  },
+  "建議還是把注意事項看完喔。": {
+   "en": "It’s still a good idea to read “{page:注意事項}” to the end. ",
+   "ja": "「{page:注意事項}」は最後まで読んでおくのがおすすめです。",
+   "vi": "Bạn vẫn nên đọc hết “{page:注意事項}” nhé. ",
+   "id": "Sebaiknya tetap baca “{page:注意事項}” sampai habis. ",
+   "tl": "Mas mabuti pa ring basahin hanggang dulo ang “{page:注意事項}”. "
+  },
+  "往下滑到最下面，點「提供個人資料給承辦人員」前面的小方框。沒勾的話「送出」是灰色的，按不下去。": {
+   "en": "Scroll to the very bottom and tap the small box in front of “{page:提供個人資料給承辦人員}”. If it’s not ticked, “{page:送出}” stays grey and can’t be tapped.",
+   "ja": "一番下までスクロールして、「{page:提供個人資料給承辦人員}」の前の小さな四角をタップしてください。チェックしないと「{page:送出}」は灰色のままで押せません。",
+   "vi": "Cuộn xuống dưới cùng, chạm vào ô nhỏ phía trước “{page:提供個人資料給承辦人員}”. Nếu chưa đánh dấu thì “{page:送出}” có màu xám, không bấm được.",
+   "id": "Gulir ke paling bawah dan ketuk kotak kecil di depan “{page:提供個人資料給承辦人員}”. Kalau belum dicentang, “{page:送出}” berwarna abu-abu dan tidak bisa ditekan.",
+   "tl": "Mag-scroll hanggang sa pinakaibaba at i-tap ang maliit na kahon sa unahan ng “{page:提供個人資料給承辦人員}”. Kung walang tsek, mananatiling kulay abo ang “{page:送出}” at hindi ito mata-tap."
+  },
+  "往下滑，看完注意事項": {
+   "en": "Scroll down and read the notes",
+   "ja": "下へスクロールして注意事項を読む",
+   "vi": "Cuộn xuống đọc phần lưu ý",
+   "id": "Gulir ke bawah dan baca catatan",
+   "tl": "Mag-scroll pababa at basahin ang paalala"
+  },
+  "打地址或按定位": {
+   "en": "Type the address or tap locate",
+   "ja": "住所を入力するか位置ボタンをタップ",
+   "vi": "Gõ địa chỉ hoặc chạm định vị",
+   "id": "Ketik alamat atau ketuk lokasi",
+   "tl": "I-type ang address o i-tap ang locate"
+  },
+  "按「確認」會回到災情類別清單。這是示範網站，沒有真的通報喔。": {
+   "en": "Tapping “{page:確認}” takes you back to the disaster category list. This is a demo site, so nothing was really reported.",
+   "ja": "「{page:確認}」を押すと、災害のカテゴリー一覧に戻ります。これはデモサイトなので、実際には通報されていません。",
+   "vi": "Bấm “{page:確認}” sẽ quay lại danh sách loại thiên tai. Đây là trang web mẫu, không báo thật đâu.",
+   "id": "Tekan “{page:確認}” untuk kembali ke daftar kategori bencana. Ini situs demo, jadi tidak benar-benar dilaporkan.",
+   "tl": "Kapag na-tap ang “{page:確認}”, babalik ka sa listahan ng kategorya ng sakuna. Demo site lang ito, kaya walang talagang naiulat."
+  },
+  "描述災情": {
+   "en": "Describe the disaster",
+   "ja": "災害の様子を伝える",
+   "vi": "Mô tả thiên tai",
+   "id": "Jelaskan bencananya",
+   "tl": "Ilarawan ang sakuna"
+  },
+  "最下面有一段「注意事項」。先往下滑，把它看完喔。看到了，我再告訴你要按哪裡。": {
+   "en": "At the bottom there is a “{page:注意事項}” section. Scroll down and read it all first. Once you have, I’ll tell you where to tap.",
+   "ja": "一番下に「{page:注意事項}」があります。まず下にスクロールして、最後まで読んでください。読めたら、どこを押すかお伝えします。",
+   "vi": "Ở dưới cùng có phần “{page:注意事項}”. Hãy cuộn xuống đọc hết trước nhé. Đọc xong, mình sẽ chỉ bạn bấm vào đâu.",
+   "id": "Di paling bawah ada bagian “{page:注意事項}”. Gulir ke bawah dan baca sampai habis dulu. Setelah itu, saya beri tahu bagian yang harus ditekan.",
+   "tl": "Sa pinakaibaba ay may seksiyong “{page:注意事項}”. Mag-scroll pababa at basahin muna itong lahat. Kapag nabasa mo na, sasabihin ko kung saan ita-tap."
+  },
+  "橋樑基礎沖刷": {
+   "en": "Bridge foundation scour",
+   "ja": "橋の基礎の洗掘",
+   "vi": "Xói lở móng cầu",
+   "id": "Gerusan fondasi jembatan",
+   "tl": "Pag-agnas ng pundasyon ng tulay"
+  },
+  "橋樑斷裂": {
+   "en": "Broken bridge",
+   "ja": "橋の破断",
+   "vi": "Cầu bị gãy",
+   "id": "Jembatan putus",
+   "tl": "Sirang tulay"
+  },
+  "注意事項是說：承辦人員依法辦案需要時，可以經過申請和主管同意，取得你的個人資料。": {
+   "en": "The notes say: when the staff need it to handle the case under the law, they can get your personal data after applying and getting a supervisor’s approval.",
+   "ja": "注意事項の内容：担当者は法律に基づいて案件を処理するために必要なとき、申請して上司の同意を得れば、あなたの個人情報を取得できます。",
+   "vi": "Phần lưu ý nói: khi nhân viên phụ trách cần để xử lý vụ việc theo luật, họ có thể lấy thông tin cá nhân của bạn sau khi xin phép và được cấp trên đồng ý.",
+   "id": "Catatannya berbunyi: bila petugas memerlukannya untuk menangani kasus sesuai hukum, mereka dapat memperoleh data pribadi Anda setelah mengajukan permohonan dan disetujui atasan.",
+   "tl": "Sinasabi ng mga paalala: kapag kailangan ito ng staff para hawakan ang kaso ayon sa batas, makukuha nila ang iyong personal na data matapos mag-apply at maaprubahan ng isang supervisor."
+  },
+  "注意事項看完了！{scroll}勾一下最下面的「提供個人資料給承辦人員」，承辦人員才能跟你聯絡。勾了以後，灰色的「送出」才會變成可以按。": {
+   "en": "You’ve read the notes! {scroll}Tick “{page:提供個人資料給承辦人員}” at the very bottom so the staff can contact you. Once it’s ticked, the grey “{page:送出}” can be tapped.",
+   "ja": "注意事項を読み終えました！{scroll}一番下の「{page:提供個人資料給承辦人員}」にチェックすると、担当者があなたに連絡できます。チェックすると、灰色の「{page:送出}」が押せるようになります。",
+   "vi": "Đã đọc xong phần lưu ý! {scroll}Đánh dấu “{page:提供個人資料給承辦人員}” ở dưới cùng để nhân viên phụ trách có thể liên lạc với bạn. Đánh dấu rồi, nút “{page:送出}” màu xám mới bấm được.",
+   "id": "Catatannya sudah dibaca! {scroll}Centang “{page:提供個人資料給承辦人員}” di paling bawah agar petugas bisa menghubungi Anda. Setelah dicentang, tombol abu-abu “{page:送出}” baru bisa ditekan.",
+   "tl": "Nabasa mo na ang mga paalala! {scroll}Lagyan ng tsek ang “{page:提供個人資料給承辦人員}” sa pinakaibaba para makontak ka ng staff. Kapag may tsek na ito, mata-tap na ang kulay abong “{page:送出}”."
+  },
+  "清單有「民生、基礎設施災情」「橋梁災情」「土石災情」「火災」四大類，點一下就會打開，再點裡面最符合的一項。": {
+   "en": "The list has four main groups: “{page:民生、基礎設施災情}”, “{page:橋梁災情}”, “{page:土石災情}” and “{page:火災}”. Tap one to open it, then tap the item inside that fits best.",
+   "ja": "一覧には「{page:民生、基礎設施災情}」「{page:橋梁災情}」「{page:土石災情}」「{page:火災}」の4つの大きな分類があります。タップすると開くので、中から一番合うものをタップしてください。",
+   "vi": "Danh sách có bốn nhóm lớn: “{page:民生、基礎設施災情}”, “{page:橋梁災情}”, “{page:土石災情}” và “{page:火災}”. Chạm vào để mở ra, rồi chạm vào mục phù hợp nhất bên trong.",
+   "id": "Daftarnya punya empat kelompok besar: “{page:民生、基礎設施災情}”, “{page:橋梁災情}”, “{page:土石災情}”, dan “{page:火災}”. Ketuk untuk membukanya, lalu ketuk item yang paling cocok di dalamnya.",
+   "tl": "May apat na pangunahing grupo ang listahan: “{page:民生、基礎設施災情}”, “{page:橋梁災情}”, “{page:土石災情}” at “{page:火災}”. I-tap ang isa para buksan ito, at i-tap ang item sa loob na pinakaangkop."
+  },
+  "災情是{cat}。": {
+   "en": "Disaster: {cat}. ",
+   "ja": "災害は{cat}です。",
+   "vi": "Thiên tai: {cat}. ",
+   "id": "Bencana: {cat}. ",
+   "tl": "Sakuna: {cat}. "
+  },
+  "災情狀況勾好了！": {
+   "en": "Ticked what you see!",
+   "ja": "災害の状況にチェックできました！",
+   "vi": "Đã đánh dấu xong tình trạng thiên tai!",
+   "id": "Keadaan bencana sudah dicentang!",
+   "tl": "Nalagyan na ng tsek ang nakikita mo!"
+  },
+  "災情狀況填好了！": {
+   "en": "The situation is filled in!",
+   "ja": "災害の状況を入力できました！",
+   "vi": "Đã điền xong tình trạng thiên tai!",
+   "id": "Keadaan bencana sudah diisi!",
+   "tl": "Napunan na ang sitwasyon!"
+  },
+  "災情通報": {
+   "en": "Disaster report",
+   "ja": "災害通報",
+   "vi": "Báo cáo thiên tai",
+   "id": "Laporan bencana",
+   "tl": "Ulat sa sakuna"
+  },
+  "災情類別選好了！接下來填災情發生的地點。": {
+   "en": "Disaster category picked! Next, fill in where it happened.",
+   "ja": "災害のカテゴリーを選びました！次に、起きた場所を入力しましょう。",
+   "vi": "Đã chọn xong loại thiên tai! Tiếp theo, điền nơi xảy ra.",
+   "id": "Kategori bencana sudah dipilih! Selanjutnya, isi tempat kejadiannya.",
+   "tl": "Napili na ang kategorya ng sakuna! Susunod, ilagay kung saan ito nangyari."
+  },
+  "看一下地點和狀況對不對，沒問題就自己按最下面的「送出」。": {
+   "en": "Check that the place and situation are right, then tap “{page:送出}” at the very bottom yourself.",
+   "ja": "場所と状況が正しいか確認して、問題なければご自身で一番下の「{page:送出}」を押してください。",
+   "vi": "Xem lại địa điểm và tình trạng có đúng không, không sao thì tự bấm “{page:送出}” ở dưới cùng.",
+   "id": "Periksa apakah lokasi dan keadaannya benar, lalu tekan sendiri “{page:送出}” di paling bawah.",
+   "tl": "Suriin kung tama ang lugar at sitwasyon, at ikaw mismo ang mag-tap ng “{page:送出}” sa pinakaibaba."
+  },
+  "看一下填的內容對不對，再自己按「送出」。": {
+   "en": "Check that what you filled in is right, then tap “{page:送出}” yourself.",
+   "ja": "入力した内容が正しいか確認してから、ご自身で「{page:送出}」を押してください。",
+   "vi": "Xem lại nội dung đã điền có đúng không, rồi tự bấm “{page:送出}”.",
+   "id": "Periksa apakah isian Anda benar, lalu tekan sendiri “{page:送出}”.",
+   "tl": "Suriin kung tama ang mga inilagay mo, at ikaw mismo ang mag-tap ng “{page:送出}”."
+  },
+  "看到路燈壞了、停電、橋梁或土石災情，可以在這裡通報：先選災情類別，再填地點和狀況，最後送出。有人受傷或有立即危險，請直接打 119。": {
+   "en": "If you see a broken street light, a power cut, or bridge or landslide damage, you can report it here: pick a disaster category, fill in the place and situation, then send it. If someone is hurt or there is immediate danger, call 119 right away.",
+   "ja": "街灯の故障、停電、橋や土砂の災害を見つけたら、ここで通報できます。災害のカテゴリーを選び、場所と状況を入力して送信します。けが人がいる、またはすぐに危険があるときは、すぐ 119 に電話してください。",
+   "vi": "Thấy đèn đường hỏng, mất điện, sự cố cầu hoặc sạt lở đất, bạn có thể báo ở đây: chọn loại thiên tai, điền địa điểm và tình trạng, rồi gửi. Có người bị thương hoặc nguy hiểm ngay lập tức, hãy gọi ngay 119.",
+   "id": "Kalau melihat lampu jalan rusak, listrik padam, kerusakan jembatan, atau tanah longsor, Anda bisa melaporkannya di sini: pilih kategori bencana, isi lokasi dan keadaannya, lalu kirim. Kalau ada yang terluka atau ada bahaya langsung, segera telepon 119.",
+   "tl": "Kung may makita kang sirang ilaw sa kalye, brownout, o pinsala sa tulay o pagguho ng lupa, puwede mo itong iulat dito: pumili ng kategorya ng sakuna, ilagay ang lugar at sitwasyon, at ipadala ito. Kung may nasaktan o may agarang panganib, tumawag agad sa 119."
+  },
+  "補充描述可以不寫": {
+   "en": "Extra details are optional",
+   "ja": "補足説明は書かなくてよい",
+   "vi": "Mô tả thêm không bắt buộc",
+   "id": "Keterangan tambahan boleh kosong",
+   "tl": "Hindi kailangan ang dagdag na detalye"
+  },
+  "變電所、電廠受災": {
+   "en": "Substation or power plant damage",
+   "ja": "変電所・発電所の被害",
+   "vi": "Trạm biến áp hoặc nhà máy điện bị hư hại",
+   "id": "Gardu atau pembangkit listrik rusak",
+   "tl": "Pinsala sa substation o planta ng kuryente"
+  },
+  "路燈故障": {
+   "en": "Broken street light",
+   "ja": "街灯の故障",
+   "vi": "Đèn đường bị hỏng",
+   "id": "Lampu jalan rusak",
+   "tl": "Sirang ilaw sa kalye"
+  },
+  "這幾個字沒有找到。把框框裡的字刪掉，再按右邊的放大鏡，清單就會回來，從清單選比較好找。": {
+   "en": "Nothing was found for those words. Delete the words in the box and tap the magnifying glass on the right; the list will come back, and picking from the list is easier.",
+   "ja": "その言葉では見つかりませんでした。枠の中の字を消して右の虫めがねを押すと一覧が戻ります。一覧から選ぶほうが探しやすいです。",
+   "vi": "Không tìm thấy với mấy chữ này. Xóa chữ trong ô rồi bấm kính lúp bên phải, danh sách sẽ hiện lại, chọn từ danh sách dễ tìm hơn.",
+   "id": "Kata-kata itu tidak ditemukan. Hapus tulisan di kotak, lalu tekan kaca pembesar di kanan; daftarnya akan muncul lagi, dan memilih dari daftar lebih mudah.",
+   "tl": "Walang nakita para sa mga salitang iyon. Burahin ang mga salita sa kahon at i-tap ang magnifying glass sa kanan; babalik ang listahan, at mas madaling pumili mula sa listahan."
+  },
+  "這是「災情通報」": {
+   "en": "This is “Disaster report”",
+   "ja": "これは「災害通報」です",
+   "vi": "Đây là “Báo cáo thiên tai”",
+   "id": "Ini “Laporan bencana”",
+   "tl": "Ito ang “Ulat sa sakuna”"
+  },
+  "通報好了！畫面寫「通報成功」。這是示範網站，沒有真的通報喔。真的有災情又很緊急，請打 119。": {
+   "en": "Reported! The screen says “{page:通報成功}”. This is a demo site, so nothing was really reported. If there is a real disaster and it’s urgent, call 119.",
+   "ja": "通報しました！画面に「{page:通報成功}」と出ています。これはデモサイトなので、実際には通報されていません。本当に災害があって緊急のときは、119 に電話してください。",
+   "vi": "Đã báo xong! Màn hình ghi “{page:通報成功}”. Đây là trang web mẫu, không báo thật đâu. Nếu thật sự có thiên tai và khẩn cấp, hãy gọi 119.",
+   "id": "Sudah dilaporkan! Layar menampilkan “{page:通報成功}”. Ini situs demo, jadi tidak benar-benar dilaporkan. Kalau benar-benar ada bencana dan mendesak, telepon 119.",
+   "tl": "Naiulat na! Nakasulat sa screen ang “{page:通報成功}”. Demo site lang ito, kaya walang talagang naiulat. Kung may totoong sakuna at apurahan ito, tumawag sa 119."
+  },
+  "通報災情": {
+   "en": "Report a disaster",
+   "ja": "災害を通報する",
+   "vi": "Báo cáo thiên tai",
+   "id": "Laporkan bencana",
+   "tl": "Mag-ulat ng sakuna"
+  },
+  "遇到哪一種災情？先點一個大類打開來看，例如「民生、基礎設施災情」。有人受傷或有危險，請先打 119！": {
+   "en": "What kind of disaster is it? First tap a main group to open it, e.g. “{page:民生、基礎設施災情}”. If someone is hurt or in danger, call 119 first!",
+   "ja": "どんな災害ですか？まず大きな分類を一つタップして開いてみてください。例：「{page:民生、基礎設施災情}」。けが人がいる、または危険なときは、先に 119 に電話してください！",
+   "vi": "Bạn gặp loại thiên tai nào? Trước tiên chạm vào một nhóm lớn để mở ra xem, ví dụ “{page:民生、基礎設施災情}”. Có người bị thương hoặc nguy hiểm, hãy gọi 119 trước!",
+   "id": "Bencana jenis apa? Ketuk dulu satu kelompok besar untuk membukanya, misalnya “{page:民生、基礎設施災情}”. Kalau ada yang terluka atau dalam bahaya, telepon 119 dulu!",
+   "tl": "Anong uri ng sakuna ito? I-tap muna ang isang pangunahing grupo para buksan ito, hal. “{page:民生、基礎設施災情}”. Kung may nasaktan o nasa panganib, tumawag muna sa 119!"
+  },
+  "選災情類別": {
+   "en": "Pick a disaster category",
+   "ja": "災害のカテゴリーを選ぶ",
+   "vi": "Chọn loại thiên tai",
+   "id": "Pilih kategori bencana",
+   "tl": "Pumili ng kategorya ng sakuna"
+  },
+  "還沒填災情描述，請往上滑，勾一個狀況或寫補充描述。": {
+   "en": "“{page:災情描述}” isn’t filled in yet. Scroll up and tick one item or write in “{page:補充描述}”.",
+   "ja": "「{page:災情描述}」がまだです。上にスクロールして、状況を一つチェックするか「{page:補充描述}」を書いてください。",
+   "vi": "Chưa điền “{page:災情描述}”. Hãy cuộn lên, đánh dấu một tình trạng hoặc viết “{page:補充描述}”.",
+   "id": "“{page:災情描述}” belum diisi. Gulir ke atas lalu centang satu keadaan atau tulis “{page:補充描述}”.",
+   "tl": "Wala pang laman ang “{page:災情描述}”. Mag-scroll pataas at lagyan ng tsek ang isang item o magsulat sa “{page:補充描述}”."
+  },
+  "開啟災情通報": {
+   "en": "Open Disaster report",
+   "ja": "災害通報を開く",
+   "vi": "Mở Báo cáo thiên tai",
+   "id": "Buka Laporan bencana",
+   "tl": "Buksan ang Ulat sa sakuna"
+  },
+  "附件可以不加": {
+   "en": "Photos are optional",
+   "ja": "添付は付けなくてよい",
+   "vi": "Tệp đính kèm không bắt buộc",
+   "id": "Lampiran boleh tidak ada",
+   "tl": "Hindi kailangan ang attachment"
+  },
+  "電力停電": {
+   "en": "Power outage",
+   "ja": "停電",
+   "vi": "Mất điện",
+   "id": "Listrik padam",
+   "tl": "Pagkawala ng kuryente"
+  },
+  "電線(桿)或纜線受損": {
+   "en": "Damaged power line or pole",
+   "ja": "電線・電柱の損傷",
+   "vi": "Dây điện hoặc cột điện hư hỏng",
+   "id": "Kabel atau tiang listrik rusak",
+   "tl": "Sirang linya o poste ng kuryente"
+  },
+  "點「地點描述」的框框，補充位置，例如「公園門口旁邊」。": {
+   "en": "Tap the “{page:地點描述}” box and add detail about the place, e.g. “公園門口旁邊” (next to the park entrance).",
+   "ja": "「{page:地點描述}」の枠をタップして、場所を補足してください。例：「公園門口旁邊」（公園の入口の横）。",
+   "vi": "Chạm vào ô “{page:地點描述}” và nói thêm về vị trí, ví dụ “公園門口旁邊” (cạnh cổng công viên).",
+   "id": "Ketuk kotak “{page:地點描述}” dan tambahkan keterangan lokasi, misalnya “公園門口旁邊” (di samping pintu taman).",
+   "tl": "I-tap ang kahon na “{page:地點描述}” at magdagdag ng detalye ng lugar, hal. “公園門口旁邊” (katabi ng pasukan ng parke)."
+  },
+  "點「最多上傳 3個檔案」的方框，可以附上照片。不加也可以：按卡片上的「跳過這格」，或說「跳過」。": {
+   "en": "Tap the “{page:最多上傳 3個檔案}” box to add photos. You can do without them: tap “Skip this field” on the card, or say “skip”.",
+   "ja": "「{page:最多上傳 3個檔案}」の枠をタップすると、写真を付けられます。付けなくても大丈夫です。カードの「この欄をスキップ」を押すか、「スキップ」と言ってください。",
+   "vi": "Chạm vào ô “{page:最多上傳 3個檔案}” để đính kèm ảnh. Không thêm cũng được: bấm “Bỏ qua ô này” trên thẻ, hoặc nói “bỏ qua”.",
+   "id": "Ketuk kotak “{page:最多上傳 3個檔案}” untuk melampirkan foto. Tanpa foto juga boleh: tekan “Lewati kolom ini” di kartu, atau ucapkan “lewati”.",
+   "tl": "I-tap ang kahon na “{page:最多上傳 3個檔案}” para magdagdag ng larawan. Puwede rin nang wala: i-tap ang “Laktawan ito” sa card, o sabihin ang “laktawan”."
+  },
+  "點「最多上傳 3個檔案」的方框，選手機裡的照片。": {
+   "en": "Tap the “{page:最多上傳 3個檔案}” box and pick photos from your phone.",
+   "ja": "「{page:最多上傳 3個檔案}」の枠をタップして、スマホの写真を選んでください。",
+   "vi": "Chạm vào ô “{page:最多上傳 3個檔案}” và chọn ảnh trong điện thoại.",
+   "id": "Ketuk kotak “{page:最多上傳 3個檔案}” dan pilih foto di ponsel Anda.",
+   "tl": "I-tap ang kahon na “{page:最多上傳 3個檔案}” at pumili ng mga larawan sa iyong phone."
+  },
+  "點「補充描述」的框框，寫看到的狀況。": {
+   "en": "Tap the “{page:補充描述}” box and write what you saw.",
+   "ja": "「{page:補充描述}」の枠をタップして、見た状況を書いてください。",
+   "vi": "Chạm vào ô “{page:補充描述}” và viết tình trạng đã thấy.",
+   "id": "Ketuk kotak “{page:補充描述}” dan tulis keadaan yang Anda lihat.",
+   "tl": "I-tap ang kahon na “{page:補充描述}” at isulat ang nakita mong kalagayan."
+  },
+  "點一下「補充描述」的框框，寫你看到的狀況，寫完按鍵盤上的「完成」收起鍵盤。": {
+   "en": "Tap the “{page:補充描述}” box and write what you see. When done, tap “Done” on the keyboard to put it away.",
+   "ja": "「{page:補充描述}」の枠をタップして、見た状況を書いてください。書き終えたらキーボードの「完了」を押して閉じてください。",
+   "vi": "Chạm vào ô “{page:補充描述}”, viết tình trạng bạn thấy, viết xong bấm “Xong” trên bàn phím để ẩn bàn phím.",
+   "id": "Ketuk kotak “{page:補充描述}” dan tulis keadaan yang Anda lihat. Setelah selesai, tekan “Selesai” di keyboard untuk menutupnya.",
+   "tl": "I-tap ang kahon na “{page:補充描述}” at isulat ang nakikita mo. Kapag tapos na, i-tap ang “Tapos na” sa keyboard para itago ito."
+  },
+  "點最符合的災情": {
+   "en": "Tap the closest kind of disaster",
+   "ja": "一番近い災害の種類をタップ",
+   "vi": "Chạm loại thiên tai phù hợp nhất",
+   "id": "Ketuk jenis bencana yang paling sesuai",
+   "tl": "I-tap ang pinakaangkop na uri ng sakuna"
+  },
+  "點最符合的那一項，例如「路燈故障」或「電力停電」。沒有一樣的，就選最接近的。": {
+   "en": "Tap the item that fits best, e.g. “{page:路燈故障}” or “{page:電力停電}”. If none is exactly right, pick the closest.",
+   "ja": "一番合う項目をタップしてください。例：「{page:路燈故障}」や「{page:電力停電}」。同じものがなければ、一番近いものを選んでください。",
+   "vi": "Chạm vào mục phù hợp nhất, ví dụ “{page:路燈故障}” hoặc “{page:電力停電}”. Không có mục giống hệt thì chọn mục gần nhất.",
+   "id": "Ketuk item yang paling cocok, misalnya “{page:路燈故障}” atau “{page:電力停電}”. Kalau tidak ada yang sama persis, pilih yang paling mirip.",
+   "tl": "I-tap ang item na pinakaangkop, hal. “{page:路燈故障}” o “{page:電力停電}”. Kung walang eksaktong tugma, piliin ang pinakamalapit."
+  }
+ }
+}

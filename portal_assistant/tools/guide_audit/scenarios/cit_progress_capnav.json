@@ -1,0 +1,22 @@
+{
+  "name": "cit_progress_capnav",
+  "description": "reportIssue.progress opened by its capabilities.json navigation (/citizen-report/, fixed in 71cc188; it used to open the category search). Follow the cards: 查詢, then a case.",
+  "page": "citizen_report",
+  "capability": "reportIssue.progress",
+  "goals": [],
+  "expect": {
+    "done": true
+  },
+  "actions": [
+    {
+      "step": "open_cases",
+      "do": "click",
+      "text": "查詢"
+    },
+    {
+      "step": "open_case",
+      "do": "click",
+      "text": "test2"
+    }
+  ]
+}
